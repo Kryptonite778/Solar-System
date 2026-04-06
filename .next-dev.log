@@ -1,0 +1,34 @@
+
+> nasa-eyes-inspired-atlas@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 1257ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.1s (1871 modules)
+ GET / 200 in 5323ms
+ ✓ Compiled in 459ms (1871 modules)
+ ✓ Compiled in 350ms (1871 modules)
+ ✓ Compiled in 285ms (1871 modules)
+ ✓ Compiled in 295ms (1871 modules)
+ ✓ Compiled in 265ms (1871 modules)
+ ✓ Compiled in 353ms (1871 modules)
+ ✓ Compiled in 294ms (1871 modules)
+ GET / 200 in 127ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1574ms (1860 modules)
+ GET /_next/static/css/app/layout.css?v=1775494900223 404 in 1704ms
+ GET /_next/static/chunks/webpack.js?v=1775494900223 404 in 1711ms
+ GET /_next/static/chunks/main-app.js?v=1775494900223 404 in 1366ms
+ GET /_next/static/chunks/app/page.js 404 in 1365ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 1366ms
+ GET / 200 in 108ms
+ GET /_next/static/css/app/layout.css?v=1775494905529 404 in 12ms
+ GET /_next/static/chunks/main-app.js?v=1775494905529 404 in 22ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 21ms
+ GET /_next/static/chunks/app/page.js 404 in 22ms
+ GET / 200 in 63ms
+ GET /_next/static/chunks/app/page.js 404 in 54ms

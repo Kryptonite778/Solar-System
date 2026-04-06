@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  @apply bg-space-radial text-cosmos-200 antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(124, 199, 255, 0.3);
+  color: white;
+}
+
+.glass-panel {
+  @apply border border-white/10 bg-white/[0.06] backdrop-blur-2xl shadow-glass;
+}
+
+.story-step {
+  scroll-snap-align: start;
+}
+
+.story-track {
+  scroll-snap-type: y mandatory;
+}
